@@ -32,7 +32,7 @@ Sahada kurulum yapan, aynı zamanda sistemi tasarlayan ve dokümante eden bir m�
 
 - 🏥 **Sağlık BT:** HBYS kurulumu, konfigürasyon ve entegrasyon; canlıya geçiş ve sonrası teknik destek
 - 🖥️ **Sistem yönetimi:** Active Directory, Domain Controller, Windows Server, sanallaştırma, yedekleme
-- 🌐 **Ağ:** Routing & switching, VLAN/VTP/STP, WAN, QoS, Cisco Packet Tracer ile kurumsal ağ tasarımı
+- 🌐 **Ağ:** Routing &amp; switching, VLAN/VTP/STP, WAN, QoS, Cisco Packet Tracer ile kurumsal ağ tasarımı
 - 📡 **Telekom:** VoIP / Sippy Softswitch, Alossoft bulut santral, numara taşıma ve çağrı yönlendirme
 - ☕ **Yazılım:** Java, Spring Boot, RESTful API, PostgreSQL, React
 - 🎓 **Eğitim:** Lise düzeyinde robotik kodlama, nesne tabanlı programlama ve dijital tasarım dersleri
@@ -60,7 +60,8 @@ Sahada kurulum yapan, aynı zamanda sistemi tasarlayan ve dokümante eden bir m�
 | Çalışma | Ne içeriyor |
 | --- | --- |
 | **[Portfolyo sitesi](https://mehmetkmrcoglu.github.io)** | Deneyim, projeler ve yetkinlikler; A4 baskıya uygun CV çıktısı |
-| **[WISP Mühendisi Rehberi](#)** | 12 modül, 36 ders ve 12 ek bölümden oluşan WISP/CCNA eğitim rehberi |
+| **[WISP Mühendisi Rehberi](https://mehmetkmrcoglu.github.io/wisp/)** | 12 modül, 36 ders ve 12 ek bölüm; A4 PDF |
+| **[CCNA 200-301 Defteri](https://mehmetkmrcoglu.github.io/ccna/)** | Konu dağılımı, 8 haftalık plan, lab senaryoları ve IOS komutları |
 | **İnsan Kaynakları Yönetim Sistemi (HRMS)** | Java, Spring Boot, React ve PostgreSQL ile geliştirilen tam katmanlı İK yönetim sistemi |
 | **Su Altı Atık Temizleme ve Nesne Algılama** | YOLOv4 ve Keras modelleriyle atık tespiti; C++ ile geliştirilmiş grafik arayüz |
 
