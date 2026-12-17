@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://mehmetkmrcoglu.github.io"><img src="https://img.shields.io/badge/Portfolyo-mehmetkmrcoglu.github.io-0b2239?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolyo"></a>
   <a href="https://mehmetkmrcoglu.github.io/Mehmet_Komurcuoglu_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-0e7490?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV (PDF)"></a>
-  <a href="mailto:mehmetkmrcoglu@gmail.com"><img src="https://img.shields.io/badge/E--posta-komurcuogluu@hotmail.com-12395c?style=for-the-badge&logo=maildotru&logoColor=white" alt="E-posta"></a>
+  <a href="mailto:mehmetkmrcoglu@gmail.com"><img src="https://img.shields.io/badge/E--posta-mehmetkmrcoglu@gmail.com-12395c?style=for-the-badge&logo=maildotru&logoColor=white" alt="E-posta"></a>
 </p>
 
 ---
