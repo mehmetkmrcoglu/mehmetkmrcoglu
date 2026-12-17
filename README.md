@@ -70,7 +70,7 @@ Sahada kurulum yapan, aynı zamanda sistemi tasarlayan ve dokümante eden bir m�
 ## İletişim
 
 <p>
-  <a href="mailto:komurcuogluu@hotmail.com"><img src="https://img.shields.io/badge/komurcuogluu@hotmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-posta"></a>
+  <a href="mailto:mehmetkmrcoglu@gmail.com"><img src="https://img.shields.io/badge/mehmetkmrcoglu@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-posta"></a>
   <a href="https://mehmetkmrcoglu.github.io"><img src="https://img.shields.io/badge/mehmetkmrcoglu.github.io-0b2239?style=flat-square&logo=googlechrome&logoColor=white" alt="Web"></a>
   <img src="https://img.shields.io/badge/%C5%9Eanl%C4%B1urfa,%20T%C3%BCrkiye-0e7490?style=flat-square&logo=googlemaps&logoColor=white" alt="Konum">
 </p>
